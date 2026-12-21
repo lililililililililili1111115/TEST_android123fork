@@ -1,0 +1,14 @@
+test-closed.md
+  h_f4a6e202e7d3ab 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "9467f82082873da9cb54dba6ca9b5b26138b808b",
+  "prompts": {},
+  "humans": {
+    "h_f4a6e202e7d3ab": {
+      "author": "h30035633 <huangzhili9@h-partners.com>"
+    }
+  }
+}
