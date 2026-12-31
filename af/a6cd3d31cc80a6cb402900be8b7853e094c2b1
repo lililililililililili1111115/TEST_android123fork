@@ -1,0 +1,14 @@
+experiment-open-default-branch.txt
+  h_f4a6e202e7d3ab 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "afa6cd3d31cc80a6cb402900be8b7853e094c2b1",
+  "prompts": {},
+  "humans": {
+    "h_f4a6e202e7d3ab": {
+      "author": "h30035633 <huangzhili9@h-partners.com>"
+    }
+  }
+}
